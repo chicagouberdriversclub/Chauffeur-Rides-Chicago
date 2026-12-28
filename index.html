@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chauffeur Rides Chicago | Book a Private Driver</title>
+<meta name="description" content="Book a private chauffeur in Chicago in a mint-condition Cadillac XT5. Airport rides, hourly chauffeur, point-to-point and event rides. Order online or call (779) 364-3544.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">🚘 Chauffeur Rides Chicago</div>
+  <a class="call" href="tel:+17793643544">Call (779) 364-3544</a>
+</header>
+<section class="hero">
+  <h1>Need a Private Driver in Chicago?</h1>
+  <p>Ride in a <strong>mint-condition Cadillac XT5</strong> luxury SUV — clean, comfortable, professional. Airport trips, appointments, events, or by the hour. Order below — it texts dispatch with your details.</p>
+  <a class="btn" href="#order">Order a Ride</a>
+</section>
+<section class="cards">
+  <div class="card featured"><span class="tag">MOST POPULAR</span><h2>Airport Ride</h2><p><strong>O'Hare $85 flat · Midway $75 flat</strong> (from Chicago). Pickup or drop-off, flight tracking on request.</p></div>
+  <div class="card"><h2>Hourly Chauffeur — $75/hr</h2><p><strong>$75 per hour, 2-hour minimum.</strong> Your driver waits while you handle business, appointments, or a night out.</p></div>
+  <div class="card"><h2>Point to Point — from $65</h2><p>One address to another in Chicago, <strong>from $65</strong>. Suburbs quoted by text.</p></div>
+  <div class="card"><h2>Events — $75/hr</h2><p>Weddings, birthdays, concerts, games at the <strong>$75/hr</strong> rate, 2-hour minimum. Arrive in style, no parking worries.</p></div>
+</section>
+<section class="order"><h2>Your Vehicle</h2><p class="note" style="text-align:center;font-size:19px">🚘 <strong>Cadillac XT5 Premium Luxury</strong> — mint condition, leather interior, room for passengers and luggage. Detailed and ready for every ride.</p></section>
+<section id="order" class="order">
+  <h2>Order Your Ride</h2>
+  <p class="note">Fill this out and tap Order — a text opens to dispatch at (779) 364-3544 with everything filled in. Tap Send to deliver it. Rates: $75/hr (2-hr min) · O'Hare $85 · Midway $75 · Point-to-point from $65. Tolls/parking extra, gratuity optional. You get confirmation back by text or call. No payment taken on this page.</p>
+  <form id="rideForm">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Your phone (callback)<input name="phone" required type="tel" autocomplete="tel" placeholder="(312) 555-0100"></label>
+    <label>Ride type
+      <select name="type" required>
+        <option value="">Choose one</option>
+        <option>Airport ride</option>
+        <option>Hourly chauffeur</option>
+        <option>Point to point</option>
+        <option>Event / special occasion</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label>Pickup address<input name="pickup" required placeholder="Street address, city"></label>
+    <label>Drop-off address<input name="dropoff" placeholder="Street address, city (or 'hourly / multiple stops')"></label>
+    <div class="row">
+      <label>Date<input name="date" required type="date"></label>
+      <label>Pickup time<input name="time" required type="time"></label>
+    </div>
+    <div class="row">
+      <label>Passengers<input name="passengers" type="number" min="1" max="10" value="1"></label>
+      <label>Hours (hourly only)<input name="hours" type="number" min="1" max="24" placeholder="—"></label>
+    </div>
+    <label>Flight number (airport only)<input name="flight" placeholder="e.g. UA 1234"></label>
+    <label>Notes<textarea name="notes" rows="3" placeholder="Child seat, luggage, stops, special requests"></textarea></label>
+    <button type="submit" class="btn big">Order Ride — Text Dispatch</button>
+  </form>
+  <p class="alt">Prefer to talk? <a href="tel:+17793643544">Call (779) 364-3544</a></p>
+</section>
+<footer>© 2026 Chauffeur Rides Chicago. Serving Chicago and suburbs.</footer>
+<script src="app.js"></script>
+</body>
+</html>
