@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chicagouberdriversclub.github.io/Chauffeur-Rides-Chicago/sitemap.xml
