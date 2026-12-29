@@ -46,7 +46,7 @@
 <section class="order"><h2>Your Vehicle</h2><p class="note" style="text-align:center;font-size:19px">🚘 <strong>Cadillac XT5 Premium Luxury</strong> — mint condition, leather interior, room for passengers and luggage. Detailed and ready for every ride.</p></section>
 <section id="order" class="order">
   <h2>Order Your Ride</h2>
-  <p class="note">Fill this out and tap Order — a text opens to dispatch at (779) 364-3544 with everything filled in. Tap Send to deliver it. Rates: $75/hr (2-hr min) · O'Hare $85 · Midway $75 · Point-to-point from $65. Tolls/parking extra, gratuity optional. You get confirmation back by text or call. No payment taken on this page.</p>
+  <p class="note">Fill this out and tap Order — a text opens to dispatch at (779) 364-3544 with everything filled in. Tap Send to deliver it. Rates: $75/hr (2-hr min) · O'Hare $85 · Midway $75 · Point-to-point from $65. Tolls/parking extra, gratuity optional. <strong>A $25 deposit is required before your ride is booked and confirmed.</strong> Dispatch will send payment instructions by text or call.</p>
   <form id="rideForm">
     <label>Your name<input name="name" required autocomplete="name"></label>
     <label>Your phone (callback)<input name="phone" required type="tel" autocomplete="tel" placeholder="(312) 555-0100"></label>
@@ -72,7 +72,12 @@
     </div>
     <label>Flight number (airport only)<input name="flight" placeholder="e.g. UA 1234"></label>
     <label>Notes<textarea name="notes" rows="3" placeholder="Child seat, luggage, stops, special requests"></textarea></label>
-    <button type="submit" class="btn big">Order Ride — Text Dispatch</button>
+    <div class="deposit-box">
+      <strong>$25 deposit required</strong>
+      <p>Your ride is not booked or confirmed until dispatch receives the $25 deposit. Dispatch will send payment instructions after you text your ride request.</p>
+      <label class="deposit-check"><input name="deposit" type="checkbox" value="acknowledged" required> I understand a $25 deposit is required before my ride is booked.</label>
+    </div>
+    <button type="submit" class="btn big">Request Ride — Text Dispatch</button>
   </form>
   <p class="alt">Prefer to talk? <a href="tel:+17793643544">Call (779) 364-3544</a></p>
 </section>
